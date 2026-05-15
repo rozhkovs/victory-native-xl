@@ -1,7 +1,6 @@
 {
   "expo": {
     "name": "Victory",
-    "newArchEnabled": true,
     "slug": "victory-native-xl-demo",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -24,7 +23,7 @@
       "userInterfaceStyle": "automatic",
       "package": "com.formidable.victorynativexldemo"
     },
-    "plugins": ["expo-router", "expo-asset"],
+    "plugins": ["expo-router", "expo-asset", "expo-image"],
     "extra": {
       "router": {
         "origin": false
